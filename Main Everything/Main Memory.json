@@ -1,6 +1,22 @@
 {
-
-
-
+    "username": "Warren",
+    "interest": "Music",
+    "music_genres": [
+        "Alternative Rock",
+        "Jazz",
+        "Experimental",
+        "Pop",
+        "Rap"
+    ],
+    "goal": "Life experience.",
+    "age": 15,
+    "favorite_color": "red",
+    "music_software": "Logic Pro",
+    "country": "Canada",
+    "learning": "Python, Music Production, Philosophy, Psychology, Asrtonomy, and all sides of science.",
+    "personality_trait": "adventurous",
+    "computer_requirement": "not create an atomic super heater",
+    "additional_favorite_color": "black",
+    "favorite_sport": "basketball"
     
 }
